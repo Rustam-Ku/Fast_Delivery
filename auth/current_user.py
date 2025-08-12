@@ -1,0 +1,6 @@
+current_user = None
+class Current_User():
+    def __init__(self,user_id):
+        self.user_id = user_id
+    def get_user(self):
+        return self.user_id
